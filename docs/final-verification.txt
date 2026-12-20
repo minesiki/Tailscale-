@@ -1,0 +1,22 @@
+Final verification 2026-12-17 19:16:28
+FILE: Tailscale互传-Android-1.3.3.apk
+  size=156028
+  sha256=588676975FE527EB65A0FA69ACF3F0883934805FDA43293967868D74ED147179
+FILE: Tailscale互传-Windows-1.3.3.zip
+  size=55460113
+  sha256=C389C2C159C86729DA416368AB7A4303CD373636DEE9EBD5AC20AF93D6298751
+APK badging:
+  package: name='com.tailtransfer.android' versionCode='8' versionName='1.3.3' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+  minSdkVersion:'26'
+  targetSdkVersion:'35'
+  launchable-activity: name='com.tailtransfer.android.MainActivity'  label='' icon=''
+APK signature:
+  Signer #1 certificate DN: CN=TailscaleTransfer, OU=Personal, O=Personal, L=Local, ST=Local, C=CN
+  Signer #1 certificate SHA-256 digest: a18467aabc26042b4593d0323d42d2f6c45fd69e5c5f92dc941981ab6261c4ae
+SELFTEST: SELFTEST PASS: 41 项检查全部通过
+WINDOWS APP DIR (versioned): C:\Users\27417\Desktop\Vibe Coding\tailscale互传\dist\TailscaleTransfer-1.3.3
+  files=290 size=155392665
+WINDOWS LIVE: old version still running, PIDs=21976,29620
+  standard dist\\TailscaleTransfer not replaced because its files are in use; new image is in dist\\TailscaleTransfer-1.3.3 and the zip.
+  openInFolder now launches explorer.exe <directory> and falls back to Desktop.open; verified with a Java ProcessBuilder probe for a folder path containing spaces, which opened the correct folder.
+  Previous 1.3.2 live results (autostart, close-to-tray, --tray) remain in docs/测试记录.md.

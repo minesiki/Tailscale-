@@ -1,0 +1,42 @@
+plugins {
+    id 'application'
+}
+
+group = 'com.tailtransfer'
+version = '1.3.3'
+
+base {
+    archivesName = 'TailscaleTransfer'
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+application {
+    mainClass = 'com.tailtransfer.desktop.Main'
+    applicationDefaultJvmArgs = ['-Dfile.encoding=UTF-8']
+}
+
+run {
+    standardInput = System.in
+    jvmArgs '-Dfile.encoding=UTF-8'
+}
+
+dependencies {
+    implementation project(':core')
+    implementation 'com.google.code.gson:gson:2.11.0'
+}
+
+tasks.register('selftest', JavaExec) {
+    group = 'verification'
+    description = '运行核心服务与传输自测'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'com.tailtransfer.desktop.SelfTest'
+    jvmArgs '-Dfile.encoding=UTF-8', '-Dstdout.encoding=UTF-8', '-Dstderr.encoding=UTF-8'
+}

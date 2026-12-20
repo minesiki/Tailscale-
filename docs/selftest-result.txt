@@ -1,0 +1,59 @@
+  PASS info.name
+  PASS info.os
+  PASS info.roots 数量
+  PASS info 根目录路径
+PASS info 接口
+  PASS 根目录列表
+  PASS 初始共享目录为空
+  PASS 列表返回绝对路径
+PASS list 接口
+  PASS mkdir
+PASS mkdir 接口
+  PASS upload 内容校验
+  PASS upload 后可见
+PASS upload 接口（中文路径）
+  PASS download 内容校验
+PASS download 接口
+  PASS 错误访问码应返回 401
+PASS 访问码鉴权
+  PASS 越界路径应返回 403
+PASS 路径越界防护
+  PASS 文件夹上传 应产生任务
+  PASS 文件夹上传 任务状态: folder/a.txt -> 完成
+  PASS 文件夹上传 任务状态: folder/sub/b.txt -> 完成
+  PASS 文件夹上传 任务状态: folder/sub/空文件.bin -> 完成
+PASS 文件夹上传（3 个文件任务全部完成）
+  PASS 文件夹上传 a.txt
+  PASS 文件夹上传 sub/b.txt
+PASS TransferEngine 文件夹上传
+  PASS 文件夹下载 应产生任务
+  PASS 文件夹下载 任务状态: folder/a.txt -> 完成
+  PASS 文件夹下载 任务状态: folder/sub/b.txt -> 完成
+  PASS 文件夹下载 任务状态: folder/sub/空文件.bin -> 完成
+  PASS 文件夹下载 任务状态: folder/sub/b.txt -> 完成
+  PASS 文件夹下载 任务状态: folder/sub/空文件.bin -> 完成
+  PASS 文件夹下载 任务状态: folder/a.txt -> 完成
+PASS 文件夹下载（6 个文件任务全部完成）
+  PASS 文件夹下载 a.txt
+  PASS 文件夹下载 sub/b.txt
+PASS TransferEngine 文件夹下载
+  PASS 同名文件夹自动编号
+PASS 同名文件保护
+  PASS 设置默认页面大小为 100%
+  PASS 页面大小按 25% 对齐
+  PASS 默认下载路径持久化
+  PASS 页面大小最大 200%
+  PASS 页面大小最小 100%
+PASS 配置：页面大小与下载路径
+  PASS 大小格式 1024 B = 1.0 KB
+  PASS 大小格式 12288 B = 12.0 KB
+  PASS 大小格式 48570040 B = 46.3 MB
+  PASS 速度格式使用 MB/s
+PASS 文件大小显示单位
+  PASS 隐藏文件仍然出现在服务端列表（由客户端过滤）
+  PASS 隐藏属性标记
+  PASS Windows System 属性标记
+PASS 隐藏/系统文件标记
+
+SELFTEST PASS: 41 项检查全部通过
+临时测试目录已清理: C:\Users\27417\AppData\Local\Temp\tailtransfer-selftest14001598932716620433

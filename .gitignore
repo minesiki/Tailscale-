@@ -1,0 +1,9 @@
+.gradle/
+**/build/
+tools/gradle/
+tools/gradle-8.7-bin.zip
+local.properties
+*.iml
+.idea/
+.DS_Store
+dist/
